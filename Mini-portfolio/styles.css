@@ -1,0 +1,79 @@
+
+
+
+/* goooooood portfolio*/
+body.gradient-bg {
+  background: linear-gradient(to bottom, #00b5b5, #4be0d2, #b7f2e1, #ffeaf2);
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+}
+
+h2 {
+  font-size: 2.25rem;
+  font-weight: bold;
+}
+
+section {
+  background-color: rgba(255, 255, 255, 0.85);
+  border-radius: 10px;
+  margin-bottom: 2rem;
+  padding: 2rem;
+}
+
+.project-card {
+  background-color: #eafffa;
+}
+
+.skill-bar {
+  font-weight: 800;
+}
+
+.skills-bar:hover {
+    cursor: pointer;
+}
+
+#webinars ul,
+#certificates ul,
+#skills ul {
+  font-size: 1.1rem;
+}
+
+#contact {
+  background-color: #b7f2e1;
+  border-radius: 10px;
+}
+
+#contact form {
+  max-width: 600px;
+  margin: auto;
+}
+
+#contact button {
+  display: block;
+  margin: 20px auto 0 auto;
+}
+
+/*Hero Section */
+.hero {
+  background-color: #00b5b5;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 6px solid white;
+  animation: pulse 3s infinite;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255,255,255, 0.7); }
+  70% { transform: scale(1.05); box-shadow: 0 0 0 10px rgba(255,255,255, 0); }
+  100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255,255,255, 0); }
+} 
+
